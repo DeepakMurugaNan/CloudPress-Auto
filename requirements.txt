@@ -1,0 +1,3 @@
+# AWS SDK (Optional if using boto3 in future versions)
+# boto3
+# PyYAML
